@@ -415,12 +415,14 @@ a:hover {
   border-bottom: 1px solid var(--border);
 }
 
-.work-media iframe {
+.work-media iframe,
+.work-media img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   border: 0;
+  object-fit: cover;
 }
 
 /* 動画URL未設定時のプレースホルダ */
