@@ -18,7 +18,8 @@
     />
     <meta property="og:locale" content="ja_JP" />
 
-    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/style.css" />
 
     <!-- 描画前にテーマを確定させ、切替時のちらつきを防ぐ -->
     <script>
@@ -139,7 +140,7 @@
             <!-- 動画URLが決まったら、この div を YouTube の iframe に差し替える -->
             <div class="work-media">
               <img
-                src="assets/sonare-day.jpg"
+                src="assets/img/sonare-day.jpg"
                 alt="「空と灯りのソナーレ」昼の部のプレイ画面。湖面から立ち上がる風の流線に押されて、願いの文字を入れた凧が空へ揚がっている。"
                 width="1568"
                 height="773"
@@ -280,33 +281,6 @@
       </div>
     </footer>
 
-    <script>
-      // テーマ切替：OS設定を初期値とし、ユーザーの選択をlocalStorageに保存する
-      (function () {
-        var btn = document.getElementById("theme-toggle");
-        if (!btn) return;
-
-        btn.addEventListener("click", function () {
-          var root = document.documentElement;
-          var current = root.getAttribute("data-theme");
-
-          // 未設定ならOS設定を現在値とみなす
-          if (!current) {
-            current = window.matchMedia("(prefers-color-scheme: dark)").matches
-              ? "dark"
-              : "light";
-          }
-
-          var next = current === "dark" ? "light" : "dark";
-          root.setAttribute("data-theme", next);
-
-          try {
-            localStorage.setItem("theme", next);
-          } catch (e) {
-            /* 保存できない環境でも切替自体は動作させる */
-          }
-        });
-      })();
-    </script>
+    <script src="assets/js/theme.js"></script>
   </body>
 </html>
