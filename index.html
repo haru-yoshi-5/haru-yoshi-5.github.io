@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>吉本 覇人 | ポートフォリオ</title>
+    <meta
+      name="description"
+      content="HAL名古屋 IT学部 高度情報学科 / 2028年3月卒業予定。体験から逆算して実装を選ぶWebエンジニア志望・吉本覇人のポートフォリオです。"
+    />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="吉本 覇人 | ポートフォリオ" />
+    <meta
+      property="og:description"
+      content="HAL名古屋 IT学部 高度情報学科 / 2028年3月卒業予定。体験から逆算して実装を選ぶWebエンジニア志望のポートフォリオ。"
+    />
+    <meta property="og:locale" content="ja_JP" />
+
+    <link rel="stylesheet" href="assets/style.css" />
+
+    <!-- 描画前にテーマを確定させ、切替時のちらつきを防ぐ -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (e) {
+          /* プライベートモード等でlocalStorageが使えない場合はOS設定に従う */
+        }
+      })();
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">本文へスキップ</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="#top">吉本 覇人</a>
+        <nav class="site-nav" aria-label="サイト内ナビゲーション">
+          <a href="#about">自己紹介</a>
+          <a href="#skills">技術</a>
+          <a href="#works">制作実績</a>
+          <a href="#contact">連絡先</a>
+        </nav>
+        <button
+          class="theme-toggle"
+          type="button"
+          id="theme-toggle"
+          aria-label="配色テーマを切り替える"
+        >
+          <span class="icon-light" aria-hidden="true">🌙</span>
+          <span class="icon-dark" aria-hidden="true">☀️</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ================= ヒーロー ================= -->
+      <section class="hero wrap" id="top">
+        <p class="eyebrow">2028年3月卒業予定 / エンジニア職を志望しています</p>
+        <h1>
+          吉本 覇人
+          <span class="reading">YOSHIMOTO HARUTO / よしもと はると</span>
+        </h1>
+        <p class="tagline">
+          「どう作るか」より先に、「なぜそう作るか」を決める。<br />
+          体験から逆算して実装を選ぶ、Webエンジニアです。
+        </p>
+        <p class="affiliation">HAL名古屋 IT学部 高度情報学科 在学中</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">制作実績を見る</a>
+          <a class="btn btn-secondary" href="#contact">連絡先</a>
+        </div>
+      </section>
+
+      <!-- ================= 自己紹介 ================= -->
+      <section class="section" id="about">
+        <div class="wrap">
+          <h2 class="section-title">自己紹介</h2>
+          <p class="section-lead">どんな姿勢でものを作っているか</p>
+          <div class="about-body">
+            <p>
+              <strong>「どう作るか」より「なぜそう作るか」を先に決めること</strong>を大事にしています。
+            </p>
+            <p>
+              初音ミク「マジカルミライ 2026」プログラミング・コンテストへの応募作品では、あえて<strong>スコアや判定を置かない</strong>設計を選びました。評価や失敗でユーザーを急かすのではなく、触れるほど世界が育つ正のフィードバックに体験を統一するためです。
+            </p>
+            <p>
+              ゲージや到達度といった内部状態も<strong>画面に数値としては出さず</strong>、風の量・灯りの強さ・水面の反射といった見た目の変化だけで伝わるようにしました。こうした「体験から逆算して実装を選ぶ」進め方で、ものづくりに取り組んでいます。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 技術 ================= -->
+      <section class="section" id="skills">
+        <div class="wrap">
+          <h2 class="section-title">使用技術</h2>
+          <p class="section-lead">個人開発で実際に手を動かして使ってきたものです</p>
+
+          <div class="skill-group skill-group--primary">
+            <h3>中心的に使っている技術</h3>
+            <ul class="tag-list">
+              <li>TypeScript</li>
+              <li>Next.js</li>
+              <li>React</li>
+              <li>PixiJS</li>
+              <li>Vite</li>
+              <li>Tailwind CSS</li>
+              <li>shadcn/ui</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>使用経験のある技術</h3>
+            <ul class="tag-list">
+              <li>Supabase</li>
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>TextAlive App API</li>
+              <li>Git / GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 制作実績 ================= -->
+      <section class="section" id="works">
+        <div class="wrap">
+          <h2 class="section-title">制作実績</h2>
+          <p class="section-lead">もっとも力を入れた作品を中心に紹介します</p>
+
+          <article class="work-featured">
+            <!-- TODO: YouTube限定公開動画のURLが分かり次第、iframeに差し替える -->
+            <div class="work-media work-media--empty">
+              <p>ここにデモ動画を埋め込みます</p>
+            </div>
+
+            <div class="work-body">
+              <p class="work-badge">
+                初音ミク「マジカルミライ 2026」プログラミング・コンテスト 応募作品
+              </p>
+              <h3>空と灯りのソナーレ</h3>
+              <p class="work-catch">
+                歌詞の風で凧を揚げ、歌詞の灯りで祭りをともす — 昼と夜、ふたつの「湖のソナーレ」。
+              </p>
+
+              <p class="work-desc">
+                コンテストのテーマ「湖のソナーレ」と、開催地・浜松の浜松まつり（凧揚げ・御殿屋台）を掛け合わせたWebリリックアプリです。TextAlive
+                App
+                APIによる歌詞同期の上に、スコアや判定のない「駆け引き」型のゲーム性を載せ、歌詞に触れるたびに世界が応える手触りを目指しました。課題曲6曲すべてに対応しています。
+              </p>
+
+              <ul class="work-points">
+                <li>
+                  <b>音ゲーにしない設計</b>
+                  <span>
+                    スコア・コンボ・判定・ゲームオーバーを一切置かず、触れるほど世界が育つ正のフィードバックに統一。それでも単調にならないよう、凧揚げと祭り灯しの「間合い」として軽い駆け引きを設計しました。
+                  </span>
+                </li>
+                <li>
+                  <b>数値を見せずに状態を伝える</b>
+                  <span>
+                    ゲージや高度を数字で表示せず、湖面から立ち上る風の量・凧糸の発光・提灯の明るさ・水面反射の強さといった見た目の変化だけで伝わるようにし、画面の没入を保ちました。
+                  </span>
+                </li>
+                <li>
+                  <b>画像素材に頼らず全描画</b>
+                  <span>
+                    空・湖・石畳・波紋・風の流線・凧・御殿屋台・提灯、さらに初音ミクの影絵まで、PixiJS
+                    8によるコード描画で表現しています。
+                  </span>
+                </li>
+              </ul>
+
+              <p class="stack-line">
+                <small
+                  >使用技術： TypeScript / PixiJS 8 / Vite+ / TextAlive App API</small
+                >
+              </p>
+
+              <div class="work-actions">
+                <a
+                  class="btn btn-primary"
+                  href="https://majicalmirai-2026.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >デモを触ってみる</a
+                >
+                <a
+                  class="btn btn-secondary"
+                  href="https://github.com/haru-yoshi-5/majicalmirai-2026"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHubでコードを見る</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <h3 class="section-title" style="margin-top: 56px">制作中の作品</h3>
+          <p class="section-lead">現在進行形で取り組んでいるものです</p>
+
+          <ul class="work-grid">
+            <li class="work-card">
+              <span class="status">制作中</span>
+              <h3>NextScope</h3>
+              <p>
+                Next.jsで作られた、Next.jsの動きを実際に確認しながら学べるWeb教材。Server
+                ComponentsやServer
+                Actionsの処理フローを可視化し、「解説を読む → 本物の機能を操作する → 裏側で起きたことを見る」流れで学べます。
+              </p>
+              <p class="stack">Next.js / TypeScript / shadcn/ui / Shiki</p>
+            </li>
+
+            <li class="work-card">
+              <span class="status">制作中</span>
+              <h3>ai-food-manage</h3>
+              <p>
+                食材の管理をAIで支援するWebアプリ。フロントエンドからバックエンド、AI機能までを一通り自分で組み立てることを目的に開発しています。
+              </p>
+              <p class="stack">Next.js / Supabase / FastAPI / Python</p>
+            </li>
+
+            <li class="work-card">
+              <span class="status">制作中</span>
+              <h3>BotなしAI会議改善アプリ</h3>
+              <p>
+                Botを会議に参加させず、録音や音声ファイルのアップロードだけでAIが議事録を生成し、会議の無駄を分析するWebアプリ。「Botなしで使える」ことをコンセプトにしています。
+              </p>
+              <p class="stack">Next.js / TypeScript / shadcn/ui</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= 連絡先 ================= -->
+      <section class="section" id="contact">
+        <div class="wrap">
+          <h2 class="section-title">連絡先</h2>
+          <p class="section-lead">お気軽にご連絡ください</p>
+          <dl class="contact-list">
+            <div>
+              <dt>メール</dt>
+              <dd>
+                <a href="mailto:harutoyoshimoto2@gmail.com"
+                  >harutoyoshimoto2@gmail.com</a
+                >
+              </dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd>
+                <a
+                  href="https://github.com/haru-yoshi-5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >github.com/haru-yoshi-5</a
+                >
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>&copy; 2026 吉本 覇人</p>
+      </div>
+    </footer>
+
+    <script>
+      // テーマ切替：OS設定を初期値とし、ユーザーの選択をlocalStorageに保存する
+      (function () {
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+
+        btn.addEventListener("click", function () {
+          var root = document.documentElement;
+          var current = root.getAttribute("data-theme");
+
+          // 未設定ならOS設定を現在値とみなす
+          if (!current) {
+            current = window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+          }
+
+          var next = current === "dark" ? "light" : "dark";
+          root.setAttribute("data-theme", next);
+
+          try {
+            localStorage.setItem("theme", next);
+          } catch (e) {
+            /* 保存できない環境でも切替自体は動作させる */
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
